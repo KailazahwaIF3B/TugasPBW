@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthyLife - Solusi Hidup Sehat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🩺 HealthyLife</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#tips">Tips Sehat</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Jaga Kesehatan Anda Bersama <span>HealthyLife</span></h1>
+      <p>Kami hadir untuk membantu Anda hidup lebih sehat dan bahagia setiap hari.</p>
+      <button onclick="scrollToSection('layanan')">Pelajari Lebih Lanjut</button>
+    </div>
+  </section>
+
+  <!-- Tips Section -->
+  <section id="tips" class="content-section">
+    <h2>Tips Hidup Sehat</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Makanan Sehat" />
+        <h3>Konsumsi Makanan Sehat</h3>
+        <p>Perbanyak sayur dan buah, serta kurangi makanan cepat saji untuk menjaga tubuh tetap bugar.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png" alt="Olahraga" />
+        <h3>Rajin Berolahraga</h3>
+        <p>Luangkan waktu minimal 30 menit setiap hari untuk beraktivitas fisik.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2927/2927347.png" alt="Tidur Cukup" />
+        <h3>Tidur yang Cukup</h3>
+        <p>Tidur yang berkualitas membantu tubuh memperbaiki sel dan meningkatkan daya tahan tubuh.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layanan Section -->
+  <section id="layanan" class="content-section">
+    <h2>Layanan Kami</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Konsultasi Dokter Online</h3>
+        <p>Dapatkan saran langsung dari dokter profesional tanpa perlu keluar rumah.</p>
+      </div>
+      <div class="card">
+        <h3>Pantauan Gaya Hidup</h3>
+        <p>Aplikasi kami membantu memantau asupan kalori dan aktivitas fisik Anda.</p>
+      </div>
+      <div class="card">
+        <h3>Artikel Edukasi Kesehatan</h3>
+        <p>Baca berbagai artikel kesehatan yang ditulis oleh pakar medis terpercaya.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artikel Section -->
+  <section id="artikel" class="content-section">
+    <h2>Artikel Kesehatan Terbaru</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Manfaat Air Putih untuk Tubuh</h3>
+        <p>Air putih berperan penting dalam menjaga fungsi organ dan keseimbangan cairan tubuh.</p>
+        <button onclick="showArticle('Air putih membantu menjaga hidrasi tubuh...')">Baca Selengkapnya</button>
+      </div>
+      <div class="card">
+        <h3>Menjaga Imun di Musim Hujan</h3>
+        <p>Cuaca dingin membuat tubuh mudah terserang flu, jaga daya tahan tubuh dengan nutrisi seimbang.</p>
+        <button onclick="showArticle('Konsumsi vitamin C, tidur cukup, dan olahraga teratur...')">Baca Selengkapnya</button>
+      </div>
+      <div class="card">
+        <h3>Olahraga Ringan di Rumah</h3>
+        <p>Tak perlu ke gym, Anda bisa tetap bugar dengan senam atau yoga ringan di rumah.</p>
+        <button onclick="showArticle('Lakukan stretching, plank, atau push up 15 menit setiap hari...')">Baca Selengkapnya</button>
+      </div>
+    </div>
+    <p id="articleContent" style="margin-top: 20px; color: #555; font-style: italic;"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 HealthyLife | Hidup Sehat Dimulai dari Sekarang</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
